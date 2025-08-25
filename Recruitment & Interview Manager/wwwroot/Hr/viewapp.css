@@ -1,0 +1,225 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ✅ Dashboard Header */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #007bff;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+    .dashboard-header h2 {
+        margin: 0;
+    }
+
+    .dashboard-header nav {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    .nav-link:hover {
+        text-decoration: underline;
+    }
+
+#logoutBtn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+    #logoutBtn:hover {
+        background: #b02a37;
+    }
+
+/* ✅ Applications Container */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* ✅ Application Card */
+.application-card {
+    background: #f9f9f9;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+/* Left side (job info) */
+.application-info {
+    flex: 1;
+}
+
+    .application-info p {
+        margin: 6px 0;
+        font-size: 14px;
+    }
+
+/* Right side (buttons) */
+.card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.application-card button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+.application-card .interview-btn {
+    background: #007bff;
+    color: white;
+}
+
+    .application-card .interview-btn:hover {
+        background: #0056b3;
+    }
+
+.application-card .reject-btn {
+    background: #dc3545;
+    color: white;
+}
+
+    .application-card .reject-btn:hover {
+        background: #b02a37;
+    }
+
+/* ✅ Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(3px);
+    overflow: auto;
+}
+
+.modal-content {
+    background: #fff;
+    margin: 100px auto;
+    padding: 25px;
+    border-radius: 12px;
+    width: 420px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    animation: slideDown 0.3s ease-out;
+    position: relative;
+}
+
+/* Close button */
+.close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 28px;
+    color: #555;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .close:hover {
+        color: #000;
+    }
+
+/* Modal Form */
+#interviewForm {
+    display: flex;
+    flex-direction: column;
+}
+
+    #interviewForm label {
+        margin: 10px 0 5px;
+        font-weight: 600;
+        color: #333;
+    }
+
+    #interviewForm input,
+    #interviewForm textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        margin-bottom: 12px;
+        font-size: 14px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #interviewForm textarea {
+        min-height: 80px;
+        resize: vertical;
+    }
+
+    /* Submit button */
+    #interviewForm button {
+        background: #007bff;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.2s;
+    }
+
+        #interviewForm button:hover {
+            background: #0056b3;
+        }
+
+/* Modal animation */
+@keyframes slideDown {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

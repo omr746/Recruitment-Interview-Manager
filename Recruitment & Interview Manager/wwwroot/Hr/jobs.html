@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Jobs</title>
+    <link rel="stylesheet" href="jobs.css">
+</head>
+<body>
+    <!-- ✅ Dashboard Header -->
+    <header class="dashboard-header">
+        <div class="welcome">
+            <h2>Welcome, <span id="userNameSpan"></span> 🎉</h2>
+        </div>
+        <nav>
+            <a href="Add.html" class="nav-link">➕ Add Job</a>
+            <a href="viewapp.html" class="nav-link">👥 View Applicants</a>
+            <button id="logoutBtn">🚪 Logout</button>
+        </nav>
+    </header>
+
+    <!-- ✅ Job Listing Section -->
+    <div class="container">
+        <h2>My Posted Jobs</h2>
+        <div id="responseMessage"></div>
+        <table id="jobsTable">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Description</th>
+                    <th>Location</th>
+                    <th>Company</th>
+                    <th>Deadline</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Jobs will be loaded here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="jobs.js"></script>
+</body>
+</html>

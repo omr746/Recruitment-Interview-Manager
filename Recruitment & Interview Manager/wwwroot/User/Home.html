@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Applications</title>
+    <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+    <!-- ✅ Dashboard Header -->
+    <header class="dashboard-header">
+        <div class="welcome">
+            <h2>Welcome, <span id="userNameSpan"></span> 🎉</h2>
+        </div>
+        <nav>
+            <a href="viewjobs.html" class="nav-link">📌 View Posted Jobs</a>
+            <a href="Home.html" class="nav-link">👥 My Applications</a>
+
+            <!-- 🔔 Notification Bell -->
+            <div class="notification-container">
+                <button id="notificationBtn">🔔</button>
+                <div id="notificationDropdown" class="notification-dropdown"></div>
+            </div>
+
+            <button id="logoutBtn">🚪 Logout</button>
+        </nav>
+
+    </header>
+
+    <!-- ✅ Applications Section -->
+    <div class="container">
+        <h2>My Applied Jobs</h2>
+        <div id="responseMessage"></div>
+        <table id="applicationsTable">
+            <thead>
+                <tr>
+                    <th>Job Title</th>
+                    <th>Company</th>
+                    <th>Location</th>
+                    <th>Deadline</th>
+                    <th>Resume</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Applications will be loaded here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="Home.js"></script>
+</body>
+</html>

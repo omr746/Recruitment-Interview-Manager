@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Job</title>
+    <link rel="stylesheet" href="Update.css">
+</head>
+<body>
+    <!-- ✅ Dashboard Header -->
+    <header class="dashboard-header">
+        <div class="welcome">
+            <h2>Welcome, <span id="userNameSpan"></span> 🎉</h2>
+        </div>
+        <nav>
+            <a href="jobs.html" class="nav-link">📋 Manage Jobs</a>
+            <a href="addJob.html" class="nav-link">➕ Add Job</a>
+            <a href="applicants.html" class="nav-link">👥 Applicants</a>
+            <button id="logoutBtn">🚪 Logout</button>
+        </nav>
+    </header>
+
+    <div class="form-container">
+        <h2>Update Job</h2>
+        <form id="updateJobForm">
+            <label for="title">Job Title</label>
+            <input type="text" id="title" required>
+
+            <label for="description">Description</label>
+            <textarea id="description" required></textarea>
+
+            <label for="company">Company</label>
+            <input type="text" id="company" required>
+
+            <label for="location">Location</label>
+            <input type="text" id="location" required>
+
+            <label for="deadline">Deadline</label>
+            <input type="date" id="deadline" required>
+
+            <button type="submit">Update Job</button>
+        </form>
+        <p id="responseMessage"></p>
+    </div>
+
+    <script src="Update.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Job</title>
+    <link rel="stylesheet" href="Add.css">
+</head>
+<body>
+    <header class="dashboard-header">
+        <div class="welcome">
+            <h2>Welcome, <span id="userNameSpan"></span> 🎉</h2>
+        </div>
+        <nav>
+            <a href="jobs.html" class="nav-link">📋 Manage Jobs</a>
+            <a href="Add.html" class="nav-link">➕ Add Job</a>
+            <a href="viewapp.html" class="nav-link">👥 Applicants</a>
+            <button id="logoutBtn">🚪 Logout</button>
+        </nav>
+    </header>
+    <div class="form-container">
+        <h2>Add New Job</h2>
+        <form id="jobForm">
+            <label for="title">Job Title</label>
+            <input type="text" id="title" required>
+
+            <label for="description">Description</label>
+            <textarea id="description" required></textarea>
+
+            <label for="location">Location</label>
+            <input type="text" id="location" required>
+            <label for="company">Company</label>
+            <input type="text" id="company" required>
+
+            <label for="deadline">Deadline</label>
+            <input type="date" id="deadline" required>
+
+            <button type="submit">Add Job</button>
+        </form>
+        <p id="responseMessage"></p>
+    </div>
+
+    <script src="Add.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // ✅ Get today in YYYY-MM-DD format
+            let today = new Date().toISOString().split("T")[0];
+            // ✅ Set the minimum selectable date to today
+            document.getElementById("deadline").setAttribute("min", today);
+        });
+    </script>
+</body>
+</html>
